@@ -8,33 +8,18 @@ import { EASE_SFLOW } from "@/lib/apple-scroll";
 const clinicSlides = [
   {
     number: "01",
+    image: CLINIC_PHOTOS.exterior.src,
+    alt: CLINIC_PHOTOS.exterior.alt,
+  },
+  {
+    number: "02",
     image: CLINIC_PHOTOS.receptionMain.src,
     alt: CLINIC_PHOTOS.receptionMain.alt,
   },
   {
-    number: "02",
-    image: CLINIC_PHOTOS.treatmentSuite.src,
-    alt: CLINIC_PHOTOS.treatmentSuite.alt,
-  },
-  {
     number: "03",
-    image: CLINIC_PHOTOS.operatingRoom.src,
-    alt: CLINIC_PHOTOS.operatingRoom.alt,
-  },
-  {
-    number: "04",
     image: CLINIC_PHOTOS.planterLobby.src,
     alt: CLINIC_PHOTOS.planterLobby.alt,
-  },
-  {
-    number: "05",
-    image: CLINIC_PHOTOS.consultationSuite.src,
-    alt: CLINIC_PHOTOS.consultationSuite.alt,
-  },
-  {
-    number: "06",
-    image: CLINIC_PHOTOS.waitingLoungeArea.src,
-    alt: CLINIC_PHOTOS.waitingLoungeArea.alt,
   },
 ] as const;
 
@@ -116,19 +101,8 @@ export default function AppleStickyShowcase() {
       />
 
       <div className="page-container relative z-10 px-3 sm:px-6">
-        {/* Section Header */}
-        <header className="mx-auto max-w-3xl text-center">
-          <p
-            className="font-display text-[11px] uppercase tracking-[0.45em] text-[var(--accent-warm)] font-semibold"
-            style={{ fontFamily: "var(--font-sans)" }}
-          >
-            INSIDE THE CLINIC
-          </p>
-          <div className="mx-auto mt-2.5 h-px w-16 bg-gradient-to-r from-transparent via-[var(--accent-warm)]/80 to-transparent" />
-        </header>
-
         {/* Gallery Carousel Container */}
-        <div className="mt-5 sm:mt-7 md:mt-8">
+        <div>
           {/* Main Stage: Carousel with Peek Side Cards */}
           <div
             className="relative flex items-center justify-center overflow-hidden py-1"
