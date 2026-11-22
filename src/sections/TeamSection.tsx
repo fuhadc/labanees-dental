@@ -3,11 +3,22 @@
 import SectionHeader from "@/components/SectionHeader";
 import { BoxRevealGrid, BoxRevealItem } from "@/components/BoxReveal";
 
-const team = [
+interface Doctor {
+  name: string;
+  role: string;
+  highlights?: string[];
+  focus?: string;
+  imageSrc: string;
+}
+
+const team: Doctor[] = [
   {
     name: "Dr. Rasha Hadi",
     role: "Implantology Specialist & Cosmetic Dentist",
-    focus: "MSc. Implantology | German • BDS, MFDS RCSPG Glasgow",
+    highlights: [
+      "MSc Implantology Specialist / Germany",
+      "MFDS RCSPG / Glasgow",
+    ],
     imageSrc: "/clinic/dr-rasha-hadi.webp",
   },
   {
@@ -40,21 +51,37 @@ export default function TeamSection() {
                   decoding="async"
                 />
               </div>
+
               <h3
                 className="font-serif text-2xl font-medium italic text-white"
                 style={{ fontFamily: "var(--font-serif)" }}
               >
                 {doctor.name}
               </h3>
+
               <p
                 className="mt-2 font-display text-[10px] uppercase tracking-[0.35em] text-[var(--accent-warm)]"
                 style={{ fontFamily: "var(--font-display)" }}
               >
                 {doctor.role}
               </p>
-              <p className="mt-5 text-sm font-light leading-relaxed text-white/55">
-                {doctor.focus}
-              </p>
+
+              {doctor.highlights ? (
+                <div className="mt-5 flex flex-col items-start gap-2">
+                  {doctor.highlights.map((item) => (
+                    <span
+                      key={item}
+                      className="inline-block rounded border border-[var(--accent-warm)]/35 bg-[var(--accent-warm)]/15 px-3 py-1.5 text-xs sm:text-sm font-medium tracking-wide text-[var(--accent-warm)]"
+                    >
+                      {item}
+                    </span>
+                  ))}
+                </div>
+              ) : (
+                <p className="mt-5 text-sm font-light leading-relaxed text-white/55">
+                  {doctor.focus}
+                </p>
+              )}
             </BoxRevealItem>
           ))}
         </BoxRevealGrid>
@@ -62,4 +89,3 @@ export default function TeamSection() {
     </section>
   );
 }
-
