@@ -10,7 +10,7 @@ const fieldClass =
 const labelClass =
   "font-display text-[10px] uppercase tracking-[0.28em] text-white/55";
 
-const WHATSAPP = "96896700335";
+const WHATSAPP = "96899100335";
 
 export default function ContactSection() {
   const [status, setStatus] = useState<"idle" | "sent">("idle");

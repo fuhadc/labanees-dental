@@ -1672,6 +1672,10 @@ section[class*="bg-\[var\(--bg-dark\)\]"],
 }
 
 /* Text colors: Primary (White) */
+.google-reviews-widget [class*="WidgetTitle__Header"],
+.google-reviews-widget .es-widget-title-header,
+[class*="WidgetTitle__Header"],
+.es-widget-title-header,
 [class*="ReviewText__Container"],
 [class*="ReviewText"],
 [class*="Header__Title"],
@@ -1684,6 +1688,10 @@ section[class*="bg-\[var\(--bg-dark\)\]"],
 }
 
 /* Text colors: Secondary/Muted (Gold or Muted White) */
+.google-reviews-widget [class*="WidgetTitle__Caption"],
+.google-reviews-widget .es-widget-title-caption,
+[class*="WidgetTitle__Caption"],
+.es-widget-title-caption,
 [class*="ReviewDate"],
 [class*="DateValue"],
 [class*="RatingValue"],
