@@ -46,6 +46,11 @@ export default function Home() {
           <ServicesSection />
         </SectionZoom>
 
+        <SectionDivider label="Specialists" />
+        <SectionZoom id="team">
+          <TeamSection />
+        </SectionZoom>
+
         <SectionDivider label="Results" />
         <SectionZoom id="before-after">
           <ReviewsSection />
@@ -53,11 +58,6 @@ export default function Home() {
 
         <SectionZoom id="why-choose">
           <WhyChooseSection />
-        </SectionZoom>
-
-        <SectionDivider label="Specialists" />
-        <SectionZoom id="team">
-          <TeamSection />
         </SectionZoom>
 
         <SectionZoom id="contact">
